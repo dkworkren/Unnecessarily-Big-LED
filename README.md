@@ -18,6 +18,11 @@ tools needed
 3. Soldering iron
 4. Scissors/cutter/cutting pliers (best option i think)
 
+# Dimensions (not that accurate)
+height = 426mm
+Length 153mm
+Width = 150mm
+
 # How to use
 Plug in the usb c to like a phone charger or smt
 switch the switch yayyaayya
